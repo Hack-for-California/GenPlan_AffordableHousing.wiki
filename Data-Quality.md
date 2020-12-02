@@ -11,6 +11,12 @@ Below we will document issues of data quality that emerge in analysis, and refle
 ## When we can't represent issues because certain values in the data are missing
 # Inaccurate data
 ## When we can't represent issues because they have been misreported (perhaps due to data entry issues, or incentives to misreport data)
+1. 12/01/2020
+2. Makenna
+3. The [Housing Implementation Tracker](https://www.hcd.ca.gov/community-development/housing-element/index.shtml) data denotes the city of Westlake Village's Housing Element as out of compliance. On the city's website there is a [letter](https://www.hcd.ca.gov/community-development/housing-element/docs/lanwestlakevillage-adopted08102020.pdf) from the HCD stating that the Housing Element is in compliance.
+4. The Housing Implementation tracker was last updated on 06/25/2019. The letter from the HCD was created on August 10, 2020.
+5. Housing elements may be wrongfully categorized as out of compliance when they are actually in compliance. 
+6. NA
 # Semantics Issues
 ## When we can't represent issues because they are precluded by definitions
 # Categorization Issues

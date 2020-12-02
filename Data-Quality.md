@@ -19,6 +19,12 @@ Below we will document issues of data quality that emerge in analysis, and refle
 ## When we can't represent issues because the sample size is too small or non-representative of a population
 # Standardization Issues
 ## When we can't represent issues because different observations in the data are being reported according to different standards
+1. 12/01/2020
+2. Makenna and Stephanie
+3. Text files are a mix of full general plans and housing elements.
+4. The full general plan may not have been published, and the housing element may have been the only document available.
+5. Word counts may be misrepresented when comparing text files that are a mix of full general plans and housing elements.
+6.  NA
 # Heterogeneity Issues
 ## When we can't represent issues because standards have glossed over local specificity - likely to be overlap with semantics issues
 # Aggregation Issues
